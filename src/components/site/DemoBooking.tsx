@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { useServerFn } from "@tanstack/react-start";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
@@ -37,6 +37,10 @@ export function DemoBookingProvider({ children }: { children: ReactNode }) {
     setOpen(true);
   }, []);
   const value = useMemo(() => ({ openDemo }), [openDemo]);
+  // Email and campaign links open the pop-up straight away with ?demo=open.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get("demo") === "open") openDemo();
+  }, [openDemo]);
   return (
     <DemoCtx.Provider value={value}>
       {children}

@@ -47,3 +47,4 @@ use the editor.
 - A catalogue entry with `href` is served by its own section routes (ISDOX lives under `/document-management/*`); its `/products/<slug>` URL 301-redirects there and it is skipped in the product sitemap loop to avoid duplicate pages.
 - Site search is client-side over `src/lib/site-search.ts` (fixed pages + catalogue data) plus a light public article list from `getSearchArticles`; add new fixed pages to its list so they stay findable without a search service.
 - Header and footer sub-groups (scanner models, `omrSoftwareMenu`, `printingMenu`) are derived from `src/lib/content.ts`, and grouped pages are filtered out of the flat Products list so each page appears in exactly one menu place.
+- `/book-a-demo` redirects to `/?demo=open`, and `?demo=open` on any page opens the demo pop-up from `DemoBookingProvider`; email/campaign links use these instead of a separate booking page so there is one booking flow.

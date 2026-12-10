@@ -128,7 +128,7 @@ export function OnScreenMarkingDetails() {
           {screens.map((sc) => (
             <figure key={sc.title} className="overflow-hidden rounded-2xl border bg-card shadow-card">
               <a href={sc.src} target="_blank" rel="noopener" className="block bg-white">
-                <img src={sc.src} alt={sc.alt} width={sc.w} height={sc.h} loading="lazy" className="aspect-[16/10] w-full object-contain object-top p-2" />
+                <img src={sc.src} alt={sc.alt} width={sc.w} height={sc.h} loading="lazy" className={`w-full object-contain p-2 ${sc.w / sc.h > 1.8 ? "aspect-[2/1]" : "aspect-[3/2]"}`} />
               </a>
               <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">
                 <span className="font-semibold text-foreground">{sc.title}.</span> {sc.text}

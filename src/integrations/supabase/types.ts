@@ -28,6 +28,7 @@ export type Database = {
           source_sent_at: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           brand_id: string
           content_html: string
@@ -56,6 +57,40 @@ export type Database = {
         }
         Relationships: []
       }
+      brochure_requests: {
+        Row: {
+          brochure: string
+          created_at: string
+          email: string
+          id: string
+          name: string
+          organisation: string | null
+          page_path: string | null
+          phone: string
+        }
+        ComputedFields: never
+        Insert: {
+          brochure: string
+          created_at?: string
+          email: string
+          id?: string
+          name: string
+          organisation?: string | null
+          page_path?: string | null
+          phone: string
+        }
+        Update: {
+          brochure?: string
+          created_at?: string
+          email?: string
+          id?: string
+          name?: string
+          organisation?: string | null
+          page_path?: string | null
+          phone?: string
+        }
+        Relationships: []
+      }
       demo_bookings: {
         Row: {
           created_at: string
@@ -68,6 +103,7 @@ export type Database = {
           product: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
@@ -100,6 +136,7 @@ export type Database = {
           is_test: boolean
           received_at: string
         }
+        ComputedFields: never
         Insert: {
           article_id: string
           delivery_id: string

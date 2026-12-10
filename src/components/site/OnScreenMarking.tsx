@@ -96,13 +96,13 @@ export function OnScreenMarkingDetails() {
       </section>
 
       <section className="container-x pt-16">
-        <h2 className="text-2xl font-bold md:text-3xl">Watch on-screen marking in action</h2>
-        <p className="mt-2 max-w-2xl text-muted-foreground">A short video of the On-Screen Marking System. It plays right here on the page.</p>
+        <h2 className="text-2xl font-bold md:text-3xl">Watch answer books being scanned for on-screen marking</h2>
+        <p className="mt-2 max-w-2xl text-muted-foreground">A short video of answer books being scanned at speed, the first step before evaluators mark them on screen.</p>
         <div className="mt-6 aspect-video max-w-4xl overflow-hidden rounded-2xl border shadow-card">
           <iframe
             className="size-full"
             src="https://www.youtube-nocookie.com/embed/DCztKy98rXU"
-            title="On-Screen Marking System video"
+            title="Answer book scanning for on-screen marking video"
             loading="lazy"
             allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen

@@ -96,6 +96,21 @@ export function OnScreenMarkingDetails() {
       </section>
 
       <section className="container-x pt-16">
+        <h2 className="text-2xl font-bold md:text-3xl">Watch answer books being scanned for on-screen marking</h2>
+        <p className="mt-2 max-w-2xl text-muted-foreground">A short video of answer books being scanned at speed, the first step before evaluators mark them on screen.</p>
+        <div className="mt-6 aspect-video max-w-4xl overflow-hidden rounded-2xl border shadow-card">
+          <iframe
+            className="size-full"
+            src="https://www.youtube-nocookie.com/embed/DCztKy98rXU"
+            title="Answer book scanning for on-screen marking video"
+            loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+      </section>
+
+      <section className="container-x pt-16">
         <h2 className="text-2xl font-bold md:text-3xl">Built around how universities evaluate</h2>
         <ul className="mt-8 grid gap-x-10 gap-y-5 md:grid-cols-2">
           {built.map(([title, text]) => (

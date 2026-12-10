@@ -1,6 +1,10 @@
 import { Check, ChevronRight } from "lucide-react";
 import markingScreen from "@/assets/osm/marking-screen.jpg.asset.json";
 import annotated from "@/assets/osm/annotated-script.jpg.asset.json";
+import adminDashboard from "@/assets/osm/admin-dashboard.png.asset.json";
+import bookletTracking from "@/assets/osm/booklet-tracking.png.asset.json";
+import scanningQueue from "@/assets/osm/scanning-job-queue.png.asset.json";
+import processFlow from "@/assets/osm/process-flow.png.asset.json";
 import { BrochureDownloadButton } from "./BrochureRequest";
 import { BookDemoButton } from "./DemoBooking";
 
@@ -40,6 +44,13 @@ const delivered = [
   ["Excel / CSV reports", "for results, MIS and analytics"],
   ["Full database backup", "handed over after evaluation"],
 ] as const;
+
+const screens = [
+  { src: adminDashboard.url, w: 1026, h: 479, title: "Admin dashboard", alt: "Admin dashboard of the On-Screen Marking System showing counts of users, tasks, classes and subjects with analytics charts", text: "Users, tasks, classes and subjects in one view, with charts of evaluation progress." },
+  { src: bookletTracking.url, w: 1915, h: 796, title: "Booklet tracking", alt: "Booklets screen listing each subject with scanned, allocated, evaluated and pending counts", text: "Every subject shows how many booklets are scanned, allocated, evaluated and still pending." },
+  { src: scanningQueue.url, w: 1171, h: 789, title: "Scanning job queue", alt: "Optic View job queue showing a scanning job with live scanned, completed and error counts", text: "Scanning jobs run in Optic View with live scanned, completed and error counts." },
+  { src: processFlow.url, w: 1580, h: 1297, title: "How answer books flow", alt: "Diagram of answer books moving from the university to barcoding, scanning and quality check, then to segregated storage, the central server and evaluation centres", text: "From the university to barcoding, scanning and quality check, then on to evaluation centres over the network." },
+];
 
 const specs = [
   { label: "Platform", value: "Python · React", note: "White-labelled, open source" },
@@ -107,6 +118,23 @@ export function OnScreenMarkingDetails() {
             allow="accelerometer; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
           />
+        </div>
+      </section>
+
+      <section className="container-x pt-16">
+        <h2 className="text-2xl font-bold md:text-3xl">Inside the system</h2>
+        <p className="mt-2 max-w-2xl text-muted-foreground">Screens from the live product, as your administrators and scanning team see them.</p>
+        <div className="mt-6 grid gap-5 md:grid-cols-2">
+          {screens.map((sc) => (
+            <figure key={sc.title} className="overflow-hidden rounded-2xl border bg-card shadow-card">
+              <a href={sc.src} target="_blank" rel="noopener" className="block bg-white">
+                <img src={sc.src} alt={sc.alt} width={sc.w} height={sc.h} loading="lazy" className={`w-full object-contain p-2 ${sc.w / sc.h > 1.8 ? "aspect-[2/1]" : "aspect-[3/2]"}`} />
+              </a>
+              <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">
+                <span className="font-semibold text-foreground">{sc.title}.</span> {sc.text}
+              </figcaption>
+            </figure>
+          ))}
         </div>
       </section>
 

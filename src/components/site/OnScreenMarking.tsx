@@ -42,7 +42,7 @@ const delivered = [
 ] as const;
 
 const specs = [
-  { label: "Platform", value: "Linux · PHP · MySQL", note: "White-labelled, open source" },
+  { label: "Platform", value: "Python · React", note: "White-labelled, open source" },
   { label: "Hosting", value: "Cloud or campus", note: "Windows or Linux clients" },
   { label: "Minimum server", value: "2 cores · 4 GB RAM", note: "20 GB SSD, Ubuntu 20.04" },
   { label: "Support", value: "Set-up to results", note: "Training and on-call help" },

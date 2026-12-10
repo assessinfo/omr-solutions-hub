@@ -84,14 +84,14 @@ export function OnScreenMarkingDetails() {
 
       <section className="container-x pt-16">
         <div className="grid gap-5 md:grid-cols-2">
-            <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
-              <img src={markingScreen.url} alt="Marking screen showing a handwritten answer with a diagram and the question-wise marks panel alongside" width={1330} height={650} loading="lazy" className="aspect-[2/1] w-full object-cover" />
-              <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Handwriting and diagrams stay sharp on screen, with question-wise marks alongside.</figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
-              <img src={annotated.url} alt="Scanned answer page with a red tick annotation and the annotation toolbar above it" width={942} height={550} loading="lazy" className="aspect-[2/1] w-full object-cover" />
-              <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Ticks, comments and other annotations are saved on the checked answer book.</figcaption>
-            </figure>
+          <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
+            <img src={markingScreen.url} alt="Marking screen showing a handwritten answer with a diagram and the question-wise marks panel alongside" width={1330} height={650} loading="lazy" className="aspect-[2/1] w-full object-cover" />
+            <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Handwriting and diagrams stay sharp on screen, with question-wise marks alongside.</figcaption>
+          </figure>
+          <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
+            <img src={annotated.url} alt="Scanned answer page with a red tick annotation and the annotation toolbar above it" width={942} height={550} loading="lazy" className="aspect-[2/1] w-full object-cover" />
+            <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Ticks, comments and other annotations are saved on the checked answer book.</figcaption>
+          </figure>
         </div>
       </section>
 

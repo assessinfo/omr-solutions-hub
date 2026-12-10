@@ -64,6 +64,7 @@ export function OnScreenMarkingDetails() {
           Answer books are scanned once. Evaluators then mark them on screen, at a centre or from home, guided by the
           rules your university sets for every subject.
         </p>
+        <BrochureDownloadButton brochure="on-screen-marking" title="On-Screen Marking System brochure" variant="outline" className="mt-6" />
         <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {steps.map((s, i) => (
             <li key={s.title} className="rounded-2xl border bg-card p-6 shadow-card">
@@ -77,8 +78,8 @@ export function OnScreenMarkingDetails() {
 
       <section className="container-x pt-16">
         <div className="grid gap-5 lg:grid-cols-[1.25fr_1fr]">
-          <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
-            <img src={evaluator.url} alt="An evaluator marking a scanned answer book on screen at a university evaluation centre" width={1400} height={1098} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+          <figure className="flex flex-col overflow-hidden rounded-2xl border bg-card shadow-card">
+            <img src={evaluator.url} alt="An evaluator marking a scanned answer book on screen at a university evaluation centre" width={1400} height={1098} loading="lazy" className="aspect-[4/3] w-full object-cover lg:aspect-auto lg:min-h-0 lg:flex-1" />
             <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">In use today: evaluators marking scanned answer books at a university evaluation centre.</figcaption>
           </figure>
           <div className="grid gap-5">

@@ -24,7 +24,10 @@ export function BrochureDownloadButton({ brochure, title, children, ...props }: 
     name,
     value: form[name],
     "aria-invalid": Boolean(errors[name]),
-    onChange: (e: React.ChangeEvent<HTMLInputElement>) => setForm({ ...form, [name]: e.target.value }),
+    onChange: (e: React.ChangeEvent<HTMLInputElement>) => {
+      setForm({ ...form, [name]: e.target.value });
+      if (errors[name]) setErrors({ ...errors, [name]: undefined });
+    },
   });
   const err = (name: Field) => errors[name] && <p className="mt-1 text-xs text-destructive">{errors[name]}</p>;
 

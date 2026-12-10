@@ -6,6 +6,7 @@ import ngo from "@/assets/ngo.jpg";
 import corporate from "@/assets/corporate.jpg";
 import ewaste from "@/assets/ewaste.jpg";
 import documents from "@/assets/documents.jpg";
+import osmEvaluator from "@/assets/osm/evaluator-at-centre.jpg.asset.json";
 import sampleSheet from "@/assets/sample-answer-sheet.jpg.asset.json";
 import img11000 from "@/assets/scanners/sr11000.jpg.asset.json";
 import img6500h from "@/assets/scanners/sr6500h.jpg.asset.json";
@@ -487,7 +488,7 @@ export const products: DetailPage[] = [
     title: "Turn filled bubbles into instant, accurate results",
     intro:
       "Six tools for every way you process paper — from scanning with any office scanner to dedicated OMR readers and full on-screen evaluation.",
-    summary: "Remark, Optic View and Mark On Screen.",
+    summary: "Remark, Optic View and On-Screen Marking.",
     image: software,
     stats: [
       { value: "6", label: "Software tools" },
@@ -500,12 +501,12 @@ export const products: DetailPage[] = [
       { title: "Remark Classic OMR", text: "Fast data collection with traditional OMR readers." },
       { title: "Optic View for Sekonic", text: "Grading and analytics built for Sekonic readers." },
       { title: "Optic View for Image", text: "Image-based OMR with smart bubble detection." },
-      { title: "Mark On Screen", text: "Secure digital evaluation of descriptive answer booklets." },
+      { title: "On-Screen Marking", text: "Secure digital evaluation of descriptive answer booklets." },
     ],
     features: [],
-    seoTitle: "OMR Software | Remark Office OMR, Optic View & Mark On Screen",
+    seoTitle: "OMR Software | Remark Office OMR, Optic View & On-Screen Marking",
     seoDescription:
-      "Compare OMR software: Remark Office OMR, Remark Test Grading, Remark Classic, Optic View and Mark On Screen digital evaluation.",
+      "Compare OMR software: Remark Office OMR, Remark Test Grading, Remark Classic, Optic View and On-Screen Marking digital evaluation.",
   },
   {
     slug: "remark-office-omr",
@@ -625,24 +626,30 @@ export const products: DetailPage[] = [
   },
   {
     slug: "mark-on-screen",
-    name: "Mark On Screen (MOS)",
+    name: "On-Screen Marking System",
     group: "Software",
-    title: "Secure, scalable digital evaluation",
+    title: "On-Screen Marking System for universities and examination boards",
     intro:
-      "Scan descriptive answer booklets and let evaluators mark them on screen — with schemas, review workflows and live progress monitoring.",
+      "Secure, schema-driven digital evaluation of answer books, from scanning to verified results. Built and supported in India by OMR India Outsources.",
     summary: "On-screen marking for answer booklets.",
-    image: software,
+    image: osmEvaluator.url,
+    imageAlt: "An evaluator marking a scanned answer book on screen at a university evaluation centre",
+    stats: [
+      { value: "100%", label: "paperless after scanning" },
+      { value: "3 levels", label: "Evaluator, Reviewer, Principal" },
+      { value: "CERT-In", label: "and STQC compliant" },
+    ],
     highlights: [
-      { title: "End-to-end evaluation", text: "Booklet upload, schema rules, task assignment, review and verification." },
-      { title: "Live monitoring", text: "See every script as not started, in progress or completed." },
-      { title: "Role-based access", text: "Separate admin, evaluator and reviewer permissions." },
+      { title: "Marked by your rules", text: "A schema rule engine sets marks, time limits, pages and compulsory questions for every subject." },
+      { title: "Checked at three levels", text: "Evaluator, reviewer and principal. Results come only from reviewer-verified marks, with a full audit trail." },
+      { title: "Booklets stay protected", text: "Student identity is masked, scripts stay on the local server and every login is OTP-based." },
     ],
     features: [
-      { title: "Tracking", items: ["Evaluator performance", "Pending evaluations", "Overall progress", "Fully auditable marks"] },
+      { title: "Tracking", items: ["Live task monitoring", "Daily MIS and marking analytics", "Balanced evaluator workloads", "Fully auditable marks"] },
     ],
-    seoTitle: "Mark On Screen | On-Screen Marking & Digital Evaluation",
+    seoTitle: "On-Screen Marking System | Digital Evaluation of Answer Books",
     seoDescription:
-      "Digital evaluation system for descriptive answer booklets: on-screen marking, review workflows, role-based access and live monitoring.",
+      "On-screen marking for universities and exam boards: scanned answer books, schema-driven marking, three-level review, masked identity and CERT-In compliant security.",
   },
   {
     slug: "omr-sheets",

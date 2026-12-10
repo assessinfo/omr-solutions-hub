@@ -4,6 +4,7 @@ import { products } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
 import { RemarkHero, RemarkResources } from "@/components/site/RemarkOffice";
 import { SheetPrintingMedia } from "@/components/site/SheetPrinting";
+import { OnScreenMarkingDetails } from "@/components/site/OnScreenMarking";
 
 export const Route = createFileRoute("/products/$slug")({
   staticData: { sitemap: true },
@@ -71,6 +72,9 @@ function ProductPage() {
     .map((p) => ({ label: p.name, to: `/products/${p.slug}`, summary: p.summary }));
   if (page.slug === "omr-sheets") {
     return <DetailView page={page} related={related} afterHero={<SheetPrintingMedia />} />;
+  }
+  if (page.slug === "mark-on-screen") {
+    return <DetailView page={page} related={related} afterHero={<OnScreenMarkingDetails />} />;
   }
   return <DetailView page={page} related={related} {...(page.slug === "remark-office-omr" ? { hero: <RemarkHero page={page} />, afterHero: <RemarkResources /> } : {})} />;
 }

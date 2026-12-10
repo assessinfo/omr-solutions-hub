@@ -647,9 +647,9 @@ export const products: DetailPage[] = [
     features: [
       { title: "Tracking", items: ["Live task monitoring", "Daily MIS and marking analytics", "Balanced evaluator workloads", "Fully auditable marks"] },
     ],
-    seoTitle: "On-Screen Marking System | Digital Evaluation of Answer Books",
+    seoTitle: "On-Screen Marking (OSM) Software | Digital Evaluation System",
     seoDescription:
-      "On-screen marking for universities and exam boards: scanned answer books, schema-driven marking, three-level review, masked identity and CERT-In compliant security.",
+      "On-Screen Marking (OSM) software and digital evaluation system for universities: descriptive answer booklet scanning, onscreen marking and three-level review.",
   },
   {
     slug: "omr-sheets",

@@ -1,5 +1,4 @@
 import { Check, ChevronRight } from "lucide-react";
-import evaluator from "@/assets/osm/evaluator-at-centre.jpg.asset.json";
 import markingScreen from "@/assets/osm/marking-screen.jpg.asset.json";
 import annotated from "@/assets/osm/annotated-script.jpg.asset.json";
 import { BrochureDownloadButton } from "./BrochureRequest";
@@ -49,6 +48,13 @@ const specs = [
   { label: "Support", value: "Set-up to results", note: "Training and on-call help" },
 ];
 
+const terms = [
+  ["On-Screen Marking (OSM)", "Evaluators mark scanned answer books on a computer instead of on paper. It is also called onscreen evaluation or digital marking, and every mark is recorded question by question."],
+  ["Digital Evaluation System", "The complete workflow in one system: scanning, set-up of subjects and marking schemes, allocation to evaluators, marking, review and the final result reports."],
+  ["Descriptive answer booklet scanning", "Handwritten answer booklets are barcoded, scanned and quality-checked, so long answers and diagrams stay sharp on screen and the paper never has to travel."],
+  ["Onscreen marking software", "The software evaluators use: a schema rule engine, a full annotation toolkit, masked student identity and three-level review, hosted on the cloud or on campus."],
+] as const;
+
 const universities = [
   "Anna University", "Panjab University", "Punjabi University, Patiala", "Kurukshetra University", "Madras University",
   "CCS University, Meerut", "Bundelkhand University, Jhansi", "SNDT University, Mumbai", "Amity University, Mumbai", "HBSU, Mumbai", "IITM",
@@ -77,21 +83,15 @@ export function OnScreenMarkingDetails() {
       </section>
 
       <section className="container-x pt-16">
-        <div className="grid gap-5 lg:grid-cols-[1.25fr_1fr]">
-          <figure className="flex flex-col overflow-hidden rounded-2xl border bg-card shadow-card">
-            <img src={evaluator.url} alt="An evaluator marking a scanned answer book on screen at a university evaluation centre" width={1400} height={1098} loading="lazy" className="aspect-[4/3] w-full object-cover lg:aspect-auto lg:min-h-0 lg:flex-1" />
-            <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">In use today: evaluators marking scanned answer books at a university evaluation centre.</figcaption>
+        <div className="grid gap-5 md:grid-cols-2">
+          <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
+            <img src={markingScreen.url} alt="Marking screen showing a handwritten answer with a diagram and the question-wise marks panel alongside" width={1330} height={650} loading="lazy" className="aspect-[2/1] w-full object-cover" />
+            <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Handwriting and diagrams stay sharp on screen, with question-wise marks alongside.</figcaption>
           </figure>
-          <div className="grid gap-5">
-            <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
-              <img src={markingScreen.url} alt="Marking screen showing a handwritten answer with a diagram and the question-wise marks panel alongside" width={1330} height={650} loading="lazy" className="aspect-[2/1] w-full object-cover" />
-              <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Handwriting and diagrams stay sharp on screen, with question-wise marks alongside.</figcaption>
-            </figure>
-            <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
-              <img src={annotated.url} alt="Scanned answer page with a red tick annotation and the annotation toolbar above it" width={942} height={550} loading="lazy" className="aspect-[2/1] w-full object-cover" />
-              <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Ticks, comments and other annotations are saved on the checked answer book.</figcaption>
-            </figure>
-          </div>
+          <figure className="overflow-hidden rounded-2xl border bg-card shadow-card">
+            <img src={annotated.url} alt="Scanned answer page with a red tick annotation and the annotation toolbar above it" width={942} height={550} loading="lazy" className="aspect-[2/1] w-full object-cover" />
+            <figcaption className="border-t px-4 py-3 text-sm text-muted-foreground">Ticks, comments and other annotations are saved on the checked answer book.</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -166,6 +166,21 @@ export function OnScreenMarkingDetails() {
             ))}
           </dl>
         </div>
+      </section>
+
+      <section className="container-x pt-16">
+        <h2 className="text-2xl font-bold md:text-3xl">OSM and digital evaluation, explained</h2>
+        <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
+          Universities and examination boards use different names for the same move from paper to screen. Here is what each one means in our system.
+        </p>
+        <dl className="mt-8 grid gap-5 md:grid-cols-2">
+          {terms.map(([term, text]) => (
+            <div key={term} className="rounded-2xl border bg-card p-6 shadow-card">
+              <dt className="text-lg font-semibold">{term}</dt>
+              <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">{text}</dd>
+            </div>
+          ))}
+        </dl>
       </section>
 
       <section className="container-x pt-16">

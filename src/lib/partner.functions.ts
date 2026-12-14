@@ -24,9 +24,17 @@ export const submitPartnerApplication = createServerFn({ method: "POST" })
     const { count: recent, error: recentError } = await supabaseAdmin.from("partner_applications")
       .select("id", { count: "exact", head: true }).gte("created_at", since);
     if (!recentError && (recent ?? 0) <= 10) {
-      await notifyOwner({ subject: partnerNotificationSubject, text: partnerApplicationText(data), replyTo: email }, {
-        apiKey: process.env["LOVABLE_API_KEY"], idempotencyKey: `partner-application-${id}`,
-      });
+      try {
+        const { sendTemplateEmail } = await import("./email-templates/send-email");
+        await sendTemplateEmail("partner-application", "sales@omr.co.in", {
+          templateData: { ...data, email, reference: id.slice(0, 8).toUpperCase() },
+          idempotencyKey: `partner-application-${id}`,
+          replyTo: email,
+        });
+      } catch (notificationError) {
+        // The saved application remains valid when notification delivery is unavailable.
+        console.error("Partner application notification failed", notificationError);
+      }
     }
     return { ok: true, reference: id.slice(0, 8).toUpperCase() };
   });

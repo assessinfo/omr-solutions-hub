@@ -1,4 +1,5 @@
 import type { ComponentType } from 'react'
+import { template as partnerApplicationTemplate } from './partner-application'
 
 export interface TemplateEntry {
   component: ComponentType<any>
@@ -9,15 +10,7 @@ export interface TemplateEntry {
   to?: string
 }
 
-/**
- * Template registry — maps template names to their React Email components.
- * Import and register new templates here after creating them in this directory.
- *
- * Example:
- *   import { template as welcomeTemplate } from './welcome'
- *   // then add to TEMPLATES: 'welcome': welcomeTemplate
- */
+/** Templates available to the app's server-side feature handlers. */
 export const TEMPLATES: Record<string, TemplateEntry> = {
-  // Add templates here as they are created, e.g.:
-  // 'welcome': welcomeTemplate,
+  'partner-application': partnerApplicationTemplate,
 }

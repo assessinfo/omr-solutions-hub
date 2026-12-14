@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Add INOMR under OMR Software with its embedded packages; desktop and phone display and menu links checked.
+
 - [x] Add Holo's signed publish/update webhook, transactional article storage, safe HTML rendering and public blog pages linked from News (23 tests pass).
 - [x] Confirm the Holo receiver is live on omrsolutions.co.in and save Holo's signing secret.
 - [ ] Verify a Holo test delivery and a real article update (awaiting Holo sending one).

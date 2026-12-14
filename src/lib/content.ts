@@ -110,6 +110,7 @@ export const omrSoftwareMenu = [
   { slug: "remark-test-grading", label: "Remark Test Grading" },
   { slug: "optic-view-sekonic", label: "Optic View for Sekonic" },
   { slug: "optic-view-image", label: "Optic View for Image" },
+  { slug: "inomr", label: "INOMR" },
 ] as const;
 export const isOmrSoftwareTool = (slug: string) => omrSoftwareMenu.some((t) => t.slug === slug);
 
@@ -487,11 +488,11 @@ export const products: DetailPage[] = [
     group: "Software",
     title: "Turn filled bubbles into instant, accurate results",
     intro:
-      "Six tools for every way you process paper — from scanning with any office scanner to dedicated OMR readers and full on-screen evaluation.",
-    summary: "Remark, Optic View and On-Screen Marking.",
+      "Seven tools for every way you process paper — from scanning with any office scanner to dedicated OMR readers and full on-screen evaluation.",
+    summary: "Remark, Optic View, INOMR and On-Screen Marking.",
     image: software,
     stats: [
-      { value: "6", label: "Software tools" },
+      { value: "7", label: "Software tools" },
       { value: "1000+", label: "Institutions" },
       { value: "24/7", label: "Support" },
     ],
@@ -502,11 +503,29 @@ export const products: DetailPage[] = [
       { title: "Optic View for Sekonic", text: "Grading and analytics built for Sekonic readers." },
       { title: "Optic View for Image", text: "Image-based OMR with smart bubble detection." },
       { title: "On-Screen Marking", text: "Secure digital evaluation of descriptive answer booklets." },
+      { title: "INOMR", text: "Check OMR answer sheets online and compare packages for scans, analysis and result PDFs." },
     ],
     features: [],
     seoTitle: "OMR Software | Remark Office OMR, Optic View & On-Screen Marking",
     seoDescription:
-      "Compare OMR software: Remark Office OMR, Remark Test Grading, Remark Classic, Optic View and On-Screen Marking digital evaluation.",
+      "Compare OMR software: Remark Office OMR, Remark Test Grading, Remark Classic, Optic View, INOMR and On-Screen Marking digital evaluation.",
+  },
+  {
+    slug: "inomr",
+    name: "INOMR",
+    group: "Software",
+    title: "INOMR — online OMR answer sheet checking",
+    intro: "Check OMR answer sheets online from a scanner or phone photo. Explore the INOMR packages below for scores, analysis and result PDFs.",
+    summary: "Online OMR sheet checking, analysis and result PDFs. Compare INOMR packages.",
+    image: software,
+    highlights: [
+      { title: "Check answer sheets", text: "Process OMR answer sheets online and view scores and analysis." },
+      { title: "Design your sheets", text: "Use the sheet designer included in the INOMR packages." },
+      { title: "Choose a package", text: "Compare Free, Silver, Gold and Platinum below for scan allowances, validity and included features." },
+    ],
+    features: [],
+    seoTitle: "INOMR | Online OMR Software & Packages | OMR Solutions",
+    seoDescription: "Explore INOMR online OMR answer sheet checking, scores, analysis and result PDFs. Compare Free, Silver, Gold and Platinum packages at OMR Solutions.",
   },
   {
     slug: "remark-office-omr",

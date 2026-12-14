@@ -1,6 +1,5 @@
 import { createServerFn } from "@tanstack/react-start";
-import { notifyOwner } from "@lovable.dev/email-js";
-import { partnerApplicationSchema, partnerApplicationText, partnerNotificationSubject } from "./partner";
+import { partnerApplicationSchema } from "./partner";
 
 type Result = { ok: true; reference: string } | { ok: false; error: string };
 

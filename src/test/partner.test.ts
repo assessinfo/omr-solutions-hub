@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { partnerApplicationSchema, partnerApplicationText, partnerNotificationSubject } from "@/lib/partner";
+import { TEMPLATES } from "@/lib/email-templates/registry";
 
 const valid = { name: "Asha Rao", email: "asha@example.com", phone: "+91 98765 43210", company: "Example Technologies", location: "New Delhi, India", partnerType: "Reseller", interests: ["OMR scanners"], businessWebsite: "", message: "Interested in reselling scanners", consent: true, website: "" };
 describe("partner applications", () => {

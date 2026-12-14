@@ -22,6 +22,7 @@ import { Route as DocumentManagementRouteImport } from './routes/document-manage
 import { Route as GetAQuoteRouteImport } from './routes/get-a-quote'
 import { Route as NewsRouteImport } from './routes/news'
 import { Route as OnlineExamRouteImport } from './routes/online-exam'
+import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -106,6 +107,11 @@ const NewsRoute = NewsRouteImport.update({
 const OnlineExamRoute = OnlineExamRouteImport.update({
   id: '/online-exam',
   path: '/online-exam',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PartnersRoute = PartnersRouteImport.update({
+  id: '/partners',
+  path: '/partners',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
@@ -226,6 +232,7 @@ export interface FileRoutesByFullPath {
   '/get-a-quote': typeof GetAQuoteRoute
   '/news': typeof NewsRoute
   '/online-exam': typeof OnlineExamRouteWithChildren
+  '/partners': typeof PartnersRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -259,6 +266,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/get-a-quote': typeof GetAQuoteRoute
   '/news': typeof NewsRoute
+  '/partners': typeof PartnersRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -295,6 +303,7 @@ export interface FileRoutesById {
   '/get-a-quote': typeof GetAQuoteRoute
   '/news': typeof NewsRoute
   '/online-exam': typeof OnlineExamRouteWithChildren
+  '/partners': typeof PartnersRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/blog/$slug': typeof BlogSlugRoute
@@ -332,6 +341,7 @@ export interface FileRouteTypes {
     | '/get-a-quote'
     | '/news'
     | '/online-exam'
+    | '/partners'
     | '/privacy-policy'
     | '/sitemap.xml'
     | '/blog/$slug'
@@ -365,6 +375,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/get-a-quote'
     | '/news'
+    | '/partners'
     | '/privacy-policy'
     | '/sitemap.xml'
     | '/blog/$slug'
@@ -400,6 +411,7 @@ export interface FileRouteTypes {
     | '/get-a-quote'
     | '/news'
     | '/online-exam'
+    | '/partners'
     | '/privacy-policy'
     | '/sitemap.xml'
     | '/blog/$slug'
@@ -436,6 +448,7 @@ export interface RootRouteChildren {
   GetAQuoteRoute: typeof GetAQuoteRoute
   NewsRoute: typeof NewsRoute
   OnlineExamRoute: typeof OnlineExamRouteWithChildren
+  PartnersRoute: typeof PartnersRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   BlogSlugRoute: typeof BlogSlugRoute
@@ -540,6 +553,13 @@ declare module '@tanstack/react-router' {
       path: '/online-exam'
       fullPath: '/online-exam'
       preLoaderRoute: typeof OnlineExamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/partners': {
+      id: '/partners'
+      path: '/partners'
+      fullPath: '/partners'
+      preLoaderRoute: typeof PartnersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy-policy': {
@@ -736,6 +756,7 @@ const rootRouteChildren: RootRouteChildren = {
   GetAQuoteRoute: GetAQuoteRoute,
   NewsRoute: NewsRoute,
   OnlineExamRoute: OnlineExamRouteWithChildren,
+  PartnersRoute: PartnersRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   BlogSlugRoute: BlogSlugRoute,

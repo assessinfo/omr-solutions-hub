@@ -153,6 +153,49 @@ export type Database = {
         }
         Relationships: []
       }
+      partner_applications: {
+        Row: {
+          business_website: string | null
+          company: string
+          created_at: string
+          email: string
+          id: string
+          interests: string[]
+          location: string
+          message: string | null
+          name: string
+          partner_type: string
+          phone: string
+        }
+        ComputedFields: never
+        Insert: {
+          business_website?: string | null
+          company: string
+          created_at?: string
+          email: string
+          id?: string
+          interests: string[]
+          location: string
+          message?: string | null
+          name: string
+          partner_type: string
+          phone: string
+        }
+        Update: {
+          business_website?: string | null
+          company?: string
+          created_at?: string
+          email?: string
+          id?: string
+          interests?: string[]
+          location?: string
+          message?: string | null
+          name?: string
+          partner_type?: string
+          phone?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

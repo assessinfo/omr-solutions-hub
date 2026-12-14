@@ -91,7 +91,8 @@ export function Footer() {
       <div className="border-t border-ink-border">
         <div className="container-x flex flex-col justify-between gap-3 py-6 text-xs md:flex-row">
           <p>© {new Date().getFullYear()} {company.legalName}. All rights reserved.</p>
-          <div className="flex gap-5">
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link to="/partners" className="hover:text-primary">Resellers & Partners</Link>
             <Link to="/applications" className="hover:text-primary">Application areas</Link>
             <Link to="/case-studies" className="hover:text-primary">Case studies</Link>
             <Link to="/careers/celebrations" className="hover:text-primary">Life at OMR</Link>

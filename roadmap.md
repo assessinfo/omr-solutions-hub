@@ -57,3 +57,6 @@
 - [ ] Email the team about each new demo booking (blocked: needs a verified email domain).
 
 - [x] Add a site-wide search button (header, desktop and phone) covering pages, products, solutions and articles.
+
+- [x] Add Reseller & Partner page, secure applications and owner email notification (test submission stored, notification sent; desktop and phone checked).
+- [ ] Send Partner Application emails specifically to sales@omr.co.in (blocked: verified sender domain required).

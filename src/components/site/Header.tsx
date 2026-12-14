@@ -57,7 +57,10 @@ const nav: NavItem[] = [
     ],
   },
   { label: "Clients", to: "/clients" },
-  { label: "About", to: "/about" },
+  { label: "About", to: "/about", children: [
+    { label: "About OMR Solutions", to: "/about", desc: "Our company and experience" },
+    { label: "Resellers & Partners", to: "/partners", desc: "Apply to work with OMR Solutions" },
+  ] },
   { label: "News", to: "/news" },
   { label: "Careers", to: "/careers" },
 ];

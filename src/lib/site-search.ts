@@ -16,6 +16,7 @@ export type SearchEntry = {
 export type SearchArticle = { slug: string; title: string; excerpt: string | null; text: string };
 
 const staticPages: SearchEntry[] = [
+  { kind: "Page", title: "Resellers & Partners", href: "/partners", description: "Apply to become an OMR Solutions reseller, implementation or referral partner for scanners, software, printing and digitisation.", keywords: "partnership distributor dealer partner application" },
   { kind: "Page", title: "Home", href: "/", description: "Sekonic OMR scanners, Remark OMR software, OMR sheet printing and exam result processing for schools, universities and government.", keywords: "omr solutions homepage" },
   { kind: "Page", title: "About OMR Solutions", href: "/about", description: "OMR India Outsources Pvt. Ltd. has delivered OMR scanning, exam processing and digitisation since 2004. Partners of Sekonic Japan and Gravic USA.", keywords: "company history team who we are mission" },
   { kind: "Page", title: "All products", href: "/products", description: "Sekonic OMR scanners, Remark and Optic View OMR software, OMR sheet printing, document scanners, book scanners and document management.", keywords: "catalogue range" },

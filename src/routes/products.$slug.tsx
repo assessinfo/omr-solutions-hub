@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
-import { DetailView, seo } from "@/components/site/Blocks";
+import { DetailView, PageHero, SectionHead, seo } from "@/components/site/Blocks";
 import { products } from "@/lib/content";
 import { SITE_URL } from "@/lib/site";
 import { RemarkHero, RemarkResources } from "@/components/site/RemarkOffice";
@@ -75,6 +75,31 @@ function ProductPage() {
   }
   if (page.slug === "mark-on-screen") {
     return <DetailView page={page} related={related} afterHero={<OnScreenMarkingDetails />} />;
+  }
+  if (page.slug === "inomr") {
+    return (
+      <DetailView
+        page={page}
+        related={related}
+        hero={<PageHero eyebrow="OMR Software · INOMR" title={page.title} intro={page.intro} />}
+        afterHero={
+          <section className="container-x pt-14" aria-labelledby="inomr-packages">
+            <div id="inomr-packages">
+              <SectionHead eyebrow="Packages" title="INOMR packages" intro="Compare the available plans and their included features. Package details are supplied directly by INOMR." />
+            </div>
+            <div className="mt-8 rounded-2xl border bg-card p-2 shadow-card sm:p-4">
+              <iframe
+                src="https://inomr.com/embed/zA1A1vwcM3nLN1-uM4HZ8e0z7vmLktD7Uub96YmM5Hg"
+                title="IN OMR packages"
+                loading="lazy"
+                style={{ width: "100%", maxWidth: 960, height: 620, border: 0 }}
+                className="mx-auto block"
+              />
+            </div>
+          </section>
+        }
+      />
+    );
   }
   return <DetailView page={page} related={related} {...(page.slug === "remark-office-omr" ? { hero: <RemarkHero page={page} />, afterHero: <RemarkResources /> } : {})} />;
 }

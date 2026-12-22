@@ -37,7 +37,7 @@ const staticPages: SearchEntry[] = [
   { kind: "Page", title: "Careers", href: "/careers", description: "Join OMR Solutions and bring fair, fast exam evaluation to universities and government across India.", keywords: "jobs vacancy hiring work with us business development manager" },
   { kind: "Page", title: "Life at OMR — celebrations", href: "/careers/celebrations", description: "We celebrate as a family — birthdays, Holi, Ganpati and team celebrations in New Delhi and Mumbai.", keywords: "culture fun festivals team photos diwali" },
   { kind: "Page", title: "Company policy", href: "/company-policy", description: "Hybrid work, generous leave, learning support, fair treatment, career growth and an organisation chart.", keywords: "hr policy leave employee benefits org chart career growth" },
-  { kind: "Page", title: "Contact us", href: "/contact", description: "Offices in New Delhi, Mumbai and Ahmedabad with maps. WhatsApp +91 85913 03477 or email sales@omr.co.in.", keywords: "address phone email whatsapp location map office delhi mumbai" },
+  { kind: "Page", title: "Contact us", href: "/contact", description: "Offices in New Delhi, Mumbai and Ahmedabad with maps. WhatsApp +91 85913 03477 or email sales@omr.co.in.", keywords: "address phone email whatsapp location map office delhi mumbai ahmedabad gujarat" },
   { kind: "Page", title: "Get a quote", href: "/get-a-quote", description: "Share your requirements for scanners, software, answer sheets or exam processing and get a quotation.", keywords: "price enquiry quotation buy cost" },
   { kind: "Page", title: "Privacy policy", href: "/privacy-policy", description: "How OMR India Outsources Pvt Ltd collects, uses and protects information you share.", keywords: "cookies data privacy" },
 ];

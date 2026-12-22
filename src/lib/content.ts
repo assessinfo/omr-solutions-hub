@@ -66,6 +66,13 @@ export const company = {
       mapQuery: "Arc One by Lotus, Off Link Road, Andheri West, Mumbai 400053",
       phone: "+91 85913 03477",
     },
+    {
+      label: "Branch office",
+      city: "Ahmedabad",
+      address: "Block-A, 606, Prahladnagar Trade Center, B/H Titanium City Center, Vejalpur, Ahmedabad, Gujarat 380051",
+      mapQuery: "Prahladnagar Trade Center, Behind Titanium City Center, Vejalpur, Ahmedabad, Gujarat 380051",
+      phone: "+91 85913 03477",
+    },
   ],
   social: {
     facebook: "https://www.facebook.com/IndiaOutsources",

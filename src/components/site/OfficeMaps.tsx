@@ -8,10 +8,10 @@ export function OfficeMaps() {
     <section className="container-x pb-20">
       <h2 className="text-2xl font-bold">Find our offices</h2>
       <p className="mt-2 max-w-2xl text-muted-foreground">
-        {company.legalName} has two offices in India — the head office in New Delhi and a branch office in Mumbai.
+        {company.legalName} has three offices in India — the head office in New Delhi and branch offices in Mumbai and Ahmedabad.
         Each map below shows the exact location; tap it to open Google Maps or get directions from where you are.
       </p>
-      <div className="mt-8 grid gap-8 lg:grid-cols-2">
+      <div className="mt-8 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
         {company.offices.map((o) => (
           <div key={o.city} className="overflow-hidden rounded-2xl border bg-card shadow-card">
             <div className="aspect-[16/10] w-full bg-secondary">

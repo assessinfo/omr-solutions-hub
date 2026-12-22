@@ -28,11 +28,11 @@ describe("Office Google Maps links", () => {
   });
 
   it("gives every office a map query that includes its city and pin code", () => {
-    expect(company.offices.length).toBe(2);
+    expect(company.offices.length).toBe(3);
     for (const o of company.offices) {
       expect(o.mapQuery).toContain(o.city);
       expect(o.mapQuery).toMatch(/\d{6}/);
     }
-    expect(company.offices.map((o) => o.city)).toEqual(["New Delhi", "Mumbai"]);
+    expect(company.offices.map((o) => o.city)).toEqual(["New Delhi", "Mumbai", "Ahmedabad"]);
   });
 });

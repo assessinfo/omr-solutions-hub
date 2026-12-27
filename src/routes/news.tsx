@@ -4,6 +4,7 @@ import { CompanyUpdates } from "@/components/site/CompanyUpdates";
 import { news } from "@/lib/content";
 import { blogQuery } from "@/lib/blog";
 import { useSuspenseQuery } from "@tanstack/react-query";
+import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -35,6 +36,8 @@ export const Route = createFileRoute("/news")({
 });
 
 function News() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const { data: posts } = useSuspenseQuery(blogQuery);
   const filters = Route.useSearch();
   const navigate = Route.useNavigate();
@@ -60,16 +63,16 @@ function News() {
         <p className="mt-3 text-muted-foreground">Browse articles and milestones by year, month or a specific date. Article dates are publication dates in India; historical milestones retain their recorded month.</p>
         <div className="mt-8 grid items-end gap-4 rounded-2xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-4">
           <div className="min-w-0 space-y-2"><Label htmlFor="news-year">Year</Label>
-            <select id="news-year" className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm" value={filters.year ?? "all"} onChange={event => { const value = event.target.value; void navigate({ search: { ...(value !== "all" ? { year: value } : {}), ...(filters.month ? { month: filters.month } : {}) }, resetScroll: false }); }}>
+            <select id="news-year" disabled={!ready} className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm" value={filters.year ?? "all"} onChange={event => { const value = event.target.value; void navigate({ search: { ...(value !== "all" ? { year: value } : {}), ...(filters.month ? { month: filters.month } : {}) }, resetScroll: false }); }}>
               <option value="all">All years</option>{years.map(year => <option key={year} value={year}>{year}</option>)}
             </select>
           </div>
           <div className="min-w-0 space-y-2"><Label htmlFor="news-month">Month</Label>
-            <select id="news-month" className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm" value={filters.month ?? "all"} onChange={event => { const value = event.target.value; void navigate({ search: { ...(filters.year ? { year: filters.year } : {}), ...(value !== "all" ? { month: value } : {}) }, resetScroll: false }); }}>
+            <select id="news-month" disabled={!ready} className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm" value={filters.month ?? "all"} onChange={event => { const value = event.target.value; void navigate({ search: { ...(filters.year ? { year: filters.year } : {}), ...(value !== "all" ? { month: value } : {}) }, resetScroll: false }); }}>
               <option value="all">All months</option>{newsMonths.map((month, index) => <option key={month} value={String(index + 1).padStart(2, "0")}>{month}</option>)}
             </select>
           </div>
-          <div className="min-w-0 space-y-2"><Label htmlFor="news-date">Specific date</Label><Input id="news-date" type="date" value={filters.date ?? ""} onChange={event => {
+          <div className="min-w-0 space-y-2"><Label htmlFor="news-date">Specific date</Label><Input id="news-date" disabled={!ready} type="date" value={filters.date ?? ""} onChange={event => {
             const date = event.target.value;
             void navigate({ search: date ? { year: date.slice(0, 4), month: date.slice(5, 7), date } : { ...(filters.year ? { year: filters.year } : {}), ...(filters.month ? { month: filters.month } : {}) }, resetScroll: false });
           }} /></div>

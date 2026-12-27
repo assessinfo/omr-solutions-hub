@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] Classify News by year and month, add an exact-date filter, and check desktop and phone browsing (date rules and preview interactions passed).
+
 - [x] Add INOMR under OMR Software with its embedded packages; desktop and phone display and menu links checked.
 
 - [x] Add Holo's signed publish/update webhook, transactional article storage, safe HTML rendering and public blog pages linked from News (23 tests pass).

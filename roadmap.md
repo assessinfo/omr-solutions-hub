@@ -1,7 +1,7 @@
 # Roadmap
 
-- [ ] Add an automatic country/Indian-city welcome pop-up and verify greetings and dismissal.
-- [ ] Confirm the service-availability promise in the welcome pop-up (awaiting owner's coverage choice).
+- [x] Add an automatic country/Indian-city welcome pop-up and verify greetings, dismissal and demo-link priority on desktop and phone.
+- [x] Confirm welcome-only wording: invite visitors to ask about availability without promising coverage.
 
 - [x] Classify News by year and month, add an exact-date filter, and check desktop and phone browsing (date rules and preview interactions passed).
 

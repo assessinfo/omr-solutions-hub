@@ -521,7 +521,7 @@ export const products: DetailPage[] = [
     slug: "inomr",
     name: "INOMR",
     group: "Software",
-    title: "INOMR — online OMR answer sheet checking",
+    title: "INOMR · online OMR answer sheet checking",
     intro: "Check OMR answer sheets online from a scanner or phone photo. Explore the INOMR packages below for scores, analysis and result PDFs.",
     summary: "Online OMR sheet checking, analysis and result PDFs. Compare INOMR packages.",
     image: software,
@@ -538,7 +538,7 @@ export const products: DetailPage[] = [
     slug: "remark-office-omr",
     name: "Remark Office OMR",
     group: "Software",
-    title: "Remark Office OMR — turn paper forms into data in minutes",
+    title: "Remark Office OMR · turn paper forms into data in minutes",
     intro:
       "The world's most popular OMR software, from our partner Gravic Inc. (USA). Create your own forms, print them on plain paper and scan them with any image scanner or copier.",
     summary: "The world's most popular OMR software for Windows.",
@@ -633,7 +633,7 @@ export const products: DetailPage[] = [
     slug: "optic-view-image",
     name: "Optic View for Image",
     group: "Software",
-    title: "Read OMR sheets from images — no special scanner needed",
+    title: "Read OMR sheets from images · no special scanner needed",
     intro:
       "Upload scanned images of your sheets and let smart bubble detection do the rest, with template design, task management and offline working built in.",
     summary: "Image-based OMR with smart detection.",

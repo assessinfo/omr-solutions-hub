@@ -94,7 +94,7 @@ export function CareerGrowth() {
           <li key={lvl} className="flex gap-4 rounded-xl border bg-card p-5">
             <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary/10 text-sm font-bold text-primary">{i + 1}</span>
             <div>
-              <h3 className="font-semibold">{lvl === "Intern" ? dept.intern : `${lvl} — ${dept.name}`}</h3>
+              <h3 className="font-semibold">{lvl === "Intern" ? dept.intern : `${lvl} · ${dept.name}`}</h3>
               <p className="mt-1 text-sm text-muted-foreground">{dept.steps[lvl]}</p>
             </div>
           </li>

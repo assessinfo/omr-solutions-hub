@@ -1,7 +1,21 @@
 import { describe, expect, it } from "vitest";
-import { normaliseVisitorLocation, shouldShowLocationWelcome, welcomeLocation } from "@/lib/visitor-location";
+import { normaliseVisitorLocation, shouldShowLocationWelcome, welcomeLocation, welcomeMapUrl, welcomeFlagUrl } from "@/lib/visitor-location";
 
 describe("Visitor location welcome", () => {
+  it("shows the international country map and its flag", () => {
+    const location = normaliseVisitorLocation("GB", "London");
+    expect(welcomeMapUrl(location)).toBe("https://www.google.com/maps?q=United%20Kingdom&output=embed&z=5");
+    expect(welcomeFlagUrl(location)).toBe("https://flagcdn.com/w160/gb.png");
+  });
+  it("centres Indian maps on the city, or India when the city is missing", () => {
+    expect(welcomeMapUrl(normaliseVisitorLocation("IN", "Mumbai"))).toBe("https://www.google.com/maps?q=Mumbai%2C%20India&output=embed&z=10");
+    expect(welcomeMapUrl(normaliseVisitorLocation("IN", null))).toBe("https://www.google.com/maps?q=India&output=embed&z=5");
+  });
+  it("does not invent a map or flag for unknown locations", () => {
+    const location = normaliseVisitorLocation(null, null);
+    expect(welcomeMapUrl(location)).toBeNull();
+    expect(welcomeFlagUrl(location)).toBeNull();
+  });
   it("welcomes international visitors using country, not city", () => {
     const location = normaliseVisitorLocation("GB", "London");
     expect(welcomeLocation(location)).toBe("United Kingdom");

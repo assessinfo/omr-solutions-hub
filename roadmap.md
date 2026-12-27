@@ -1,5 +1,8 @@
 # Roadmap
 
+- [ ] Add an automatic country/Indian-city welcome pop-up and verify greetings and dismissal.
+- [ ] Confirm the service-availability promise in the welcome pop-up (awaiting owner's coverage choice).
+
 - [x] Classify News by year and month, add an exact-date filter, and check desktop and phone browsing (date rules and preview interactions passed).
 
 - [x] Add INOMR under OMR Software with its embedded packages; desktop and phone display and menu links checked.

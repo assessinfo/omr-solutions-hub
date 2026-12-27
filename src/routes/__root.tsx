@@ -19,6 +19,7 @@ import { DemoBookingProvider } from "@/components/site/DemoBooking";
 import { company } from "@/lib/content";
 import { CookieBanner } from "@/components/site/CookieBanner";
 import { consentDefaults } from "@/lib/consent-defaults";
+import { LocationWelcome } from "@/components/site/LocationWelcome";
 
 function NotFoundComponent() {
   return (
@@ -140,6 +141,7 @@ function RootComponent() {
       <Footer />
       <WhatsAppChat />
       <CookieBanner />
+      <LocationWelcome />
       </DemoBookingProvider>
     </QueryClientProvider>
   );

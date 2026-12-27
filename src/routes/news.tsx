@@ -76,7 +76,7 @@ function News() {
             const date = event.target.value;
             void navigate({ search: date ? { year: date.slice(0, 4), month: date.slice(5, 7), date } : { ...(filters.year ? { year: filters.year } : {}), ...(filters.month ? { month: filters.month } : {}) }, resetScroll: false });
           }} /></div>
-          <Button variant="outline" disabled={!hasFilters} onClick={() => void navigate({ search: {}, resetScroll: false })}>Clear filters</Button>
+          <Button variant="outline" disabled={!ready || !hasFilters} onClick={() => void navigate({ search: {}, resetScroll: false })}>Clear filters</Button>
         </div>
         <p role="status" className="mt-5 text-sm text-muted-foreground">{filtered.length} {filtered.length === 1 ? "entry" : "entries"}{hasFilters ? " matching your selection" : " in the archive"}</p>
         {groups.length === 0 && <div className="mt-8 rounded-2xl border border-dashed p-10 text-center"><h3 className="text-xl font-semibold">No news for this selection</h3><p className="mt-2 text-muted-foreground">Choose another date or clear the filters to see all news.</p></div>}

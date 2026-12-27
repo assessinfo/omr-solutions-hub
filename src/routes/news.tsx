@@ -7,7 +7,6 @@ import { useSuspenseQuery } from "@tanstack/react-query";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { groupNewsByDate, matchesNewsDate, milestoneMonth, newsDateLabel, newsMonths, publicationDay } from "@/lib/news-archive";
 
 export const Route = createFileRoute("/news")({
@@ -61,16 +60,14 @@ function News() {
         <p className="mt-3 text-muted-foreground">Browse articles and milestones by year, month or a specific date. Article dates are publication dates in India; historical milestones retain their recorded month.</p>
         <div className="mt-8 grid items-end gap-4 rounded-2xl border bg-card p-5 sm:grid-cols-2 lg:grid-cols-4">
           <div className="min-w-0 space-y-2"><Label htmlFor="news-year">Year</Label>
-            <Select value={filters.year ?? "all"} onValueChange={value => void navigate({ search: { ...(value !== "all" ? { year: value } : {}), ...(filters.month ? { month: filters.month } : {}) }, resetScroll: false })}>
-              <SelectTrigger id="news-year"><SelectValue placeholder="All years" /></SelectTrigger>
-              <SelectContent><SelectItem value="all">All years</SelectItem>{years.map(year => <SelectItem key={year} value={year}>{year}</SelectItem>)}</SelectContent>
-            </Select>
+            <select id="news-year" className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm" value={filters.year ?? "all"} onChange={event => { const value = event.target.value; void navigate({ search: { ...(value !== "all" ? { year: value } : {}), ...(filters.month ? { month: filters.month } : {}) }, resetScroll: false }); }}>
+              <option value="all">All years</option>{years.map(year => <option key={year} value={year}>{year}</option>)}
+            </select>
           </div>
           <div className="min-w-0 space-y-2"><Label htmlFor="news-month">Month</Label>
-            <Select value={filters.month ?? "all"} onValueChange={value => void navigate({ search: { ...(filters.year ? { year: filters.year } : {}), ...(value !== "all" ? { month: value } : {}) }, resetScroll: false })}>
-              <SelectTrigger id="news-month"><SelectValue placeholder="All months" /></SelectTrigger>
-              <SelectContent><SelectItem value="all">All months</SelectItem>{newsMonths.map((month, index) => <SelectItem key={month} value={String(index + 1).padStart(2, "0")}>{month}</SelectItem>)}</SelectContent>
-            </Select>
+            <select id="news-month" className="h-9 w-full rounded-md border border-input bg-background px-3 text-sm" value={filters.month ?? "all"} onChange={event => { const value = event.target.value; void navigate({ search: { ...(filters.year ? { year: filters.year } : {}), ...(value !== "all" ? { month: value } : {}) }, resetScroll: false }); }}>
+              <option value="all">All months</option>{newsMonths.map((month, index) => <option key={month} value={String(index + 1).padStart(2, "0")}>{month}</option>)}
+            </select>
           </div>
           <div className="min-w-0 space-y-2"><Label htmlFor="news-date">Specific date</Label><Input id="news-date" type="date" value={filters.date ?? ""} onChange={event => {
             const date = event.target.value;

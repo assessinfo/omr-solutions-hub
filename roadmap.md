@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] Add a country flag and map to the welcome pop-up; check country and Indian-city display on desktop and phone.
+
 - [x] Add an automatic country/Indian-city welcome pop-up and verify greetings, dismissal and demo-link priority on desktop and phone.
 - [x] Confirm welcome-only wording: invite visitors to ask about availability without promising coverage.
 

@@ -15,6 +15,17 @@ export function welcomeLocation(location: VisitorLocation): string | null {
   return location.countryCode === "IN" ? location.city ?? "India" : location.country;
 }
 
+export function welcomeMapUrl(location: VisitorLocation): string | null {
+  if (!location.country) return null;
+  const city = location.countryCode === "IN" ? location.city : null;
+  const query = city ? `${city}, India` : location.country;
+  return `https://www.google.com/maps?q=${encodeURIComponent(query)}&output=embed&z=${city ? 10 : 5}`;
+}
+
+export function welcomeFlagUrl(location: VisitorLocation): string | null {
+  return location.countryCode ? `https://flagcdn.com/w160/${location.countryCode.toLowerCase()}.png` : null;
+}
+
 export function shouldShowLocationWelcome(search: string): boolean {
   const params = new URLSearchParams(search);
   return params.get("demo") !== "open" && params.get("chat") !== "open" && !params.has("gclid");

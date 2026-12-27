@@ -38,9 +38,9 @@ function Pricing() {
         </div>
         <div className="mt-16"><SectionHead eyebrow="AI module add-ons" title="Add AI where you need it" /></div>
         <CardGrid items={[
-          { title: "AI Question Bank — $0.08 / prompt", text: "Generate MCQs, True/False and essay questions by topic." },
-          { title: "AI Remote Proctoring — $0.25 / exam", text: "Face detection, presence tracking and automated warnings." },
-          { title: "AI Data Analytics — $20 / 500 exams", text: "Cohort performance insights and multi-language reports." },
+          { title: "AI Question Bank · $0.08 / prompt", text: "Generate MCQs, True/False and essay questions by topic." },
+          { title: "AI Remote Proctoring · $0.25 / exam", text: "Face detection, presence tracking and automated warnings." },
+          { title: "AI Data Analytics · $20 / 500 exams", text: "Cohort performance insights and multi-language reports." },
         ]} />
       </section>
       <section className="border-y bg-secondary py-16">

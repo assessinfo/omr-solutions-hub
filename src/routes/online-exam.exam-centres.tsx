@@ -25,7 +25,7 @@ const journey = [
 function Centres() {
   return (
     <>
-      <PageHero eyebrow="Computer-based testing" title="From online application to result — with exams at your centres" intro="Before the exam: online. On exam day: at the centre. After the exam: online again." />
+      <PageHero eyebrow="Computer-based testing" title="From online application to result · with exams at your centres" intro="Before the exam: online. On exam day: at the centre. After the exam: online again." />
       <section className="container-x py-16">
         <SectionHead eyebrow="Candidate journey" title="Six simple steps" />
         <ol className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-6">

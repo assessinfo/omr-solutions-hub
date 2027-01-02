@@ -21,7 +21,7 @@ function EnquiryLanding() {
         <div className="absolute inset-0 -z-10 bg-ink/85" />
         <div className="container-x py-14 md:py-20">
           <p className="text-sm font-semibold text-primary">OMR India Outsources Pvt. Ltd. · Since 2004</p>
-          <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight tracking-normal text-ink-foreground md:text-5xl">OMR Solutions</h1>
+          <h1 className="mt-5 max-w-3xl text-4xl font-bold leading-tight tracking-normal text-ink-foreground md:text-5xl">Get an OMR Quote</h1>
           <p className="mt-5 max-w-2xl text-xl font-semibold text-ink-foreground">The right technology for your next exam.</p>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-muted md:text-lg">Sekonic OMR scanners, Remark Office OMR, answer sheet printing and exam processing — let's talk about what your institution needs.</p>
           <div className="mt-7 flex flex-wrap gap-3">
